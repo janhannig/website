@@ -207,6 +207,14 @@ h3 {
 	padding-left: 0px;
 	
 }
+#obsah .research-content h2 {
+	font: bold 15px Arial, Helvetica, sans-serif;
+	color: #1A1A1A;
+	margin: 14px 0 10px;
+}
+#obsah .publications h2 {
+	text-align: center;
+}
 #obsah a{
 	color: #005A9C;
 	text-decoration: underline;
